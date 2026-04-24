@@ -1,0 +1,10 @@
+# 学员画像分析仪 - 依赖文件
+# Learner Profiler Requirements
+
+# 核心依赖
+matplotlib>=3.5.0
+numpy>=1.21.0
+Pillow>=9.0.0
+
+# 可选依赖（用于生成Word报告）
+# python-docx>=0.8.11
